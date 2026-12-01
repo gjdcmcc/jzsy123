@@ -1,0 +1,6 @@
+node_modules/
+dist/
+assets-original/
+.DS_Store
+.env*
+!.env.example
